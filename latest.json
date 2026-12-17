@@ -5,6 +5,19 @@
   "releases": [
     {
       "version": "1.0.8",
+      "build": 136,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-18T08:47:00Z",
+      "releaseTag": "v1.0.8-build136",
+      "ipaName": "niuniu-v136.ipa",
+      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v136.ipa",
+      "size": 2204627,
+      "sha256": "92e9a26fd43c3365b73fe9b39665cde5e66b6e0e017b798fdcc3b469f4af25d0",
+      "notes": "1. 取消一键导出日志：移除主界面与设置页的快捷导出入口，恢复为在 设置 → 诊断与实验 → 日志 → 导出诊断日志 中导出；\n2. 检查更新移入设置：不再启动时自动弹窗，改为在「设置 → 支持 → 检查更新」手动检查（关于页也保留入口）；\n3. 更新展示优化：发现新版本时直接显示新版更新内容卡片，更新说明逐条清晰排版；已是最新版本时给出明确提示。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
+      "version": "1.0.8",
       "build": 135,
       "minimumOSVersion": "16.0",
       "publishedAt": "2026-12-18T08:40:00Z",
