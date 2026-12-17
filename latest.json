@@ -5,15 +5,15 @@
   "releases": [
     {
       "version": "1.0.8",
-      "build": 133,
+      "build": 134,
       "minimumOSVersion": "16.0",
       "publishedAt": "2026-12-18T00:30:00Z",
-      "releaseTag": "v1.0.8-build133",
-      "ipaName": "niuniu-v133.ipa",
-      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v133.ipa",
-      "size": 2200721,
-      "sha256": "6966ded59182e460588f5e7d478fe7b4a28c9184eb61b1e27e47466d0a80617a",
-      "notes": "1. 更新通道改为牛牛助手自有更新源（chen1203260599-web/NiuniuReleases），不再依赖上游 CarWithin 仓库；\n2. 内置 gh-proxy、jsDelivr 等国内可达镜像自动回退，下载 IPA 仍校验大小与 SHA-256。",
+      "releaseTag": "v1.0.8-build134",
+      "ipaName": "niuniu-v134.ipa",
+      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v134.ipa",
+      "size": 2200567,
+      "sha256": "27e4d537c7f7b368be76ea492110d33d5f8f896536c730114b039b1e884b8114",
+      "notes": "1. 更新通道改为牛牛助手自有更新源（chen1203260599-web/NiuniuReleases），不再依赖上游 CarWithin 仓库；\n2. 主源走 GitHub Pages，内置 gh-proxy / jsDelivr 国内镜像自动回退；\n3. 下载 IPA 仍校验大小与 SHA-256。",
       "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
     }
   ]
