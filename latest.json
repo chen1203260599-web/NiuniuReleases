@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.9",
+      "build": 137,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-18T08:52:00Z",
+      "releaseTag": "v1.0.9-build137",
+      "ipaName": "niuniu-v137.ipa",
+      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v137.ipa",
+      "size": 2204336,
+      "sha256": "5f94d832f547e415eb1dbfc3bab7b9495b19bb3117c561c7da65e4a5a1791b99",
+      "notes": "1. 测试版本 1.0.9（build 137）：用于验证设置内「检查更新」能否检测到新版本；\n2. 检查更新源优化：优先使用低延迟镜像获取 latest.json 并附带时间戳绕过缓存，GitHub Pages / jsDelivr / raw 依次回退，刚发布的新版本也能及时检测到；\n3. 其余功能与上一版一致：倒车回连提速、日志瘦身、设置内检查更新并展示新版更新内容。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.8",
       "build": 136,
       "minimumOSVersion": "16.0",
