@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "product": "Niuniu",
+  "platform": "ios",
+  "releases": [
+    {
+      "version": "1.0.8",
+      "build": 132,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-18T00:30:00Z",
+      "releaseTag": "v1.0.8-build132",
+      "ipaName": "niuniu-v132.ipa",
+      "ipaURL": "https://cdn.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v132.ipa",
+      "size": 2200834,
+      "sha256": "9e2925e2ebdc6275045dce0ee268e4b6d4258e8af24eb22ad3f6a850fe82dc3b",
+      "notes": "更新通道改为牛牛助手自有更新源：检查更新和下载 IPA 不再依赖上游 CarWithin 仓库，内置主源 + CDN 镜像自动回退；下载仍校验大小与 SHA-256。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    }
+  ]
+}
