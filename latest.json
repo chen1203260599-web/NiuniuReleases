@@ -5,6 +5,19 @@
   "releases": [
     {
       "version": "1.0.8",
+      "build": 135,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-18T08:40:00Z",
+      "releaseTag": "v1.0.8-build135",
+      "ipaName": "niuniu-v135.ipa",
+      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v135.ipa",
+      "size": 2204108,
+      "sha256": "1a53f855308c886917ca3ce4b5b2f7a0f4d1f1114ae729939579c30fb4373372",
+      "notes": "1. 倒车回连提速：倒车软重连去抖 0.8→0.5 秒、重启等待 0.15→0.05 秒，恢复踢帧 350/700/1050ms 提前到 50/250/500ms，倒车补帧 0.8 秒进入，软重连监控 0.5 秒起每 6 秒一次、0.1 秒轮询；每次倒车都可预热，倒车期间缓存新会话关键帧，4113 回来立即推帧；\n2. 诊断日志一键导出：主界面底部新增「导出诊断日志」按钮，设置页「支持」也有一键入口，导出文件带版本/系统/时间头；\n3. 日志瘦身：轮转上限 512KB→128KB（两份合计≤256KB），拉帧/帧计数/心跳/补帧等周期日志大幅降频，连续开车 1 小时日志明显变小。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
+      "version": "1.0.8",
       "build": 134,
       "minimumOSVersion": "16.0",
       "publishedAt": "2026-12-18T00:30:00Z",
