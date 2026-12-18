@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.10",
+      "build": 138,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-18T13:17:00Z",
+      "releaseTag": "v1.0.10-build138",
+      "ipaName": "niuniu-v138.ipa",
+      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v138.ipa",
+      "size": 2204183,
+      "sha256": "c2812e43fd3086d4eb729f0206a16cf6c534edb6dbdb497bd4efccbb4f167db4",
+      "notes": "1. 修复喊 Siri 时车机断开 CarPlay 画面：日志显示 Siri 会让音频切到 BluetoothHFP，车机同时上报 4112 切走，旧逻辑误判为倒车并立即软重连拆掉 CarPlay；\n2. 倒车预热改为停留 1.5 秒后再触发，检测到 Siri/蓝牙通话（BluetoothHFP）占用时跳过 CarPlay 软重连，保留原会话等车机回来；\n3. 修正倒车软重连日志里次数显示错误。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.9",
       "build": 137,
       "minimumOSVersion": "16.0",
