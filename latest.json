@@ -4,6 +4,19 @@
  "platform": "ios",
  "releases": [
   {
+   "version": "1.0.13",
+   "build": 141,
+   "minimumOSVersion": "16.0",
+   "publishedAt": "2026-12-18T14:27:21Z",
+   "releaseTag": "v1.0.13-build141",
+   "ipaName": "niuniu-v141.ipa",
+   "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v141.ipa",
+   "size": 2207962,
+   "sha256": "290f87b3ad630233031614bc41cf0aa02afa04009ec2dd0071e99ef1c8a683c7",
+   "notes": "1. 修复车机音频回执 0x103f0 未应答导致媒体握手卡住、车机不回连 10920，界面一直停在「正在初始化」（iOS 27 真机日志定位）；\n2. 收到 0x103f0 后回复 0x103f1，车机继续下发 0x10450、开流与视频回连；\n3. 不影响 iOS 16/17 原有连接流程。",
+   "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+  },
+  {
    "version": "1.0.12",
    "build": 140,
    "minimumOSVersion": "16.0",
