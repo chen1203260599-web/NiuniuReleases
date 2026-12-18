@@ -1,72 +1,59 @@
 {
-  "schemaVersion": 1,
-  "product": "Niuniu",
-  "platform": "ios",
-  "releases": [
-    {
-      "version": "1.0.10",
-      "build": 138,
-      "minimumOSVersion": "16.0",
-      "publishedAt": "2026-12-18T13:17:00Z",
-      "releaseTag": "v1.0.10-build138",
-      "ipaName": "niuniu-v138.ipa",
-      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v138.ipa",
-      "size": 2204183,
-      "sha256": "c2812e43fd3086d4eb729f0206a16cf6c534edb6dbdb497bd4efccbb4f167db4",
-      "notes": "1. 修复喊 Siri 时车机断开 CarPlay 画面：日志显示 Siri 会让音频切到 BluetoothHFP，车机同时上报 4112 切走，旧逻辑误判为倒车并立即软重连拆掉 CarPlay；\n2. 倒车预热改为停留 1.5 秒后再触发，检测到 Siri/蓝牙通话（BluetoothHFP）占用时跳过 CarPlay 软重连，保留原会话等车机回来；\n3. 修正倒车软重连日志里次数显示错误。",
-      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
-    },
-    {
-      "version": "1.0.9",
-      "build": 137,
-      "minimumOSVersion": "16.0",
-      "publishedAt": "2026-12-18T08:52:00Z",
-      "releaseTag": "v1.0.9-build137",
-      "ipaName": "niuniu-v137.ipa",
-      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v137.ipa",
-      "size": 2204336,
-      "sha256": "5f94d832f547e415eb1dbfc3bab7b9495b19bb3117c561c7da65e4a5a1791b99",
-      "notes": "1. 测试版本 1.0.9（build 137）：用于验证设置内「检查更新」能否检测到新版本；\n2. 检查更新源优化：优先使用低延迟镜像获取 latest.json 并附带时间戳绕过缓存，GitHub Pages / jsDelivr / raw 依次回退，刚发布的新版本也能及时检测到；\n3. 其余功能与上一版一致：倒车回连提速、日志瘦身、设置内检查更新并展示新版更新内容。",
-      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
-    },
-    {
-      "version": "1.0.8",
-      "build": 136,
-      "minimumOSVersion": "16.0",
-      "publishedAt": "2026-12-18T08:47:00Z",
-      "releaseTag": "v1.0.8-build136",
-      "ipaName": "niuniu-v136.ipa",
-      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v136.ipa",
-      "size": 2204627,
-      "sha256": "92e9a26fd43c3365b73fe9b39665cde5e66b6e0e017b798fdcc3b469f4af25d0",
-      "notes": "1. 取消一键导出日志：移除主界面与设置页的快捷导出入口，恢复为在 设置 → 诊断与实验 → 日志 → 导出诊断日志 中导出；\n2. 检查更新移入设置：不再启动时自动弹窗，改为在「设置 → 支持 → 检查更新」手动检查（关于页也保留入口）；\n3. 更新展示优化：发现新版本时直接显示新版更新内容卡片，更新说明逐条清晰排版；已是最新版本时给出明确提示。",
-      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
-    },
-    {
-      "version": "1.0.8",
-      "build": 135,
-      "minimumOSVersion": "16.0",
-      "publishedAt": "2026-12-18T08:40:00Z",
-      "releaseTag": "v1.0.8-build135",
-      "ipaName": "niuniu-v135.ipa",
-      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v135.ipa",
-      "size": 2204108,
-      "sha256": "1a53f855308c886917ca3ce4b5b2f7a0f4d1f1114ae729939579c30fb4373372",
-      "notes": "1. 倒车回连提速：倒车软重连去抖 0.8→0.5 秒、重启等待 0.15→0.05 秒，恢复踢帧 350/700/1050ms 提前到 50/250/500ms，倒车补帧 0.8 秒进入，软重连监控 0.5 秒起每 6 秒一次、0.1 秒轮询；每次倒车都可预热，倒车期间缓存新会话关键帧，4113 回来立即推帧；\n2. 诊断日志一键导出：主界面底部新增「导出诊断日志」按钮，设置页「支持」也有一键入口，导出文件带版本/系统/时间头；\n3. 日志瘦身：轮转上限 512KB→128KB（两份合计≤256KB），拉帧/帧计数/心跳/补帧等周期日志大幅降频，连续开车 1 小时日志明显变小。",
-      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
-    },
-    {
-      "version": "1.0.8",
-      "build": 134,
-      "minimumOSVersion": "16.0",
-      "publishedAt": "2026-12-18T00:30:00Z",
-      "releaseTag": "v1.0.8-build134",
-      "ipaName": "niuniu-v134.ipa",
-      "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v134.ipa",
-      "size": 2200567,
-      "sha256": "27e4d537c7f7b368be76ea492110d33d5f8f896536c730114b039b1e884b8114",
-      "notes": "1. 更新通道改为牛牛助手自有更新源（chen1203260599-web/NiuniuReleases），不再依赖上游 CarWithin 仓库；\n2. 主源走 GitHub Pages，内置 gh-proxy / jsDelivr 国内镜像自动回退；\n3. 下载 IPA 仍校验大小与 SHA-256。",
-      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
-    }
-  ]
+ "schemaVersion": 1,
+ "product": "Niuniu",
+ "platform": "ios",
+ "releases": [
+  {
+   "version": "1.0.11",
+   "build": 139,
+   "minimumOSVersion": "16.0",
+   "publishedAt": "2026-12-18T13:30:48Z",
+   "releaseTag": "v1.0.11-build139",
+   "ipaName": "niuniu-v139.ipa",
+   "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v139.ipa",
+   "size": 2204084,
+   "sha256": "4c7e06c0ceffdaea6e2fc9b6d75d4c5d77d1b7e1c239d08cfd85af1b34f9e27b",
+   "notes": "1. 牛牛 1024×496 高清档画质优化：码率由 4 Mbit/s 提升到 6 Mbit/s，QP 上界由 34 降到 30（P 帧不再发糊）；\n2. 高清档开启“画质优先”编码策略，细节与文字边缘更清晰；\n3. 普通档（含 iOS 16 老车机 EC 参数）保持不变。",
+   "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+  },
+  {
+   "version": "1.0.10",
+   "build": 138,
+   "minimumOSVersion": "16.0",
+   "publishedAt": "2026-12-18T13:17:00Z",
+   "releaseTag": "v1.0.10-build138",
+   "ipaName": "niuniu-v138.ipa",
+   "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v138.ipa",
+   "size": 2204183,
+   "sha256": "c2812e43fd3086d4eb729f0206a16cf6c534edb6dbdb497bd4efccbb4f167db4",
+   "notes": "1. 修复喊 Siri 时车机断开 CarPlay 画面：日志显示 Siri 会让音频切到 BluetoothHFP，车机同时上报 4112 切走，旧逻辑误判为倒车并立即软重连拆掉 CarPlay；\n2. 倒车预热改为停留 1.5 秒后再触发，检测到 Siri/蓝牙通话（BluetoothHFP）占用时跳过 CarPlay 软重连，保留原会话等车机回来；\n3. 修正倒车软重连日志里次数显示错误。",
+   "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+  },
+  {
+   "version": "1.0.9",
+   "build": 137,
+   "minimumOSVersion": "16.0",
+   "publishedAt": "2026-12-18T08:52:00Z",
+   "releaseTag": "v1.0.9-build137",
+   "ipaName": "niuniu-v137.ipa",
+   "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v137.ipa",
+   "size": 2204336,
+   "sha256": "5f94d832f547e415eb1dbfc3bab7b9495b19bb3117c561c7da65e4a5a1791b99",
+   "notes": "1. 测试版本 1.0.9（build 137）：用于验证设置内「检查更新」能否检测到新版本；\n2. 检查更新源优化：优先使用低延迟镜像获取 latest.json 并附带时间戳绕过缓存，GitHub Pages / jsDelivr / raw 依次回退，刚发布的新版本也能及时检测到；\n3. 其余功能与上一版一致：倒车回连提速、日志瘦身、设置内检查更新并展示新版更新内容。",
+   "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+  },
+  {
+   "version": "1.0.8",
+   "build": 136,
+   "minimumOSVersion": "16.0",
+   "publishedAt": "2026-12-18T08:47:00Z",
+   "releaseTag": "v1.0.8-build136",
+   "ipaName": "niuniu-v136.ipa",
+   "ipaURL": "https://testingcf.jsdelivr.net/gh/chen1203260599-web/NiuniuReleases@main/niuniu-v136.ipa",
+   "size": 2204627,
+   "sha256": "92e9a26fd43c3365b73fe9b39665cde5e66b6e0e017b798fdcc3b469f4af25d0",
+   "notes": "1. 取消一键导出日志：移除主界面与设置页的快捷导出入口，恢复为在 设置 → 诊断与实验 → 日志 → 导出诊断日志 中导出；\n2. 检查更新移入设置：不再启动时自动弹窗，改为在「设置 → 支持 → 检查更新」手动检查（关于页也保留入口）；\n3. 更新展示优化：发现新版本时直接显示新版更新内容卡片，更新说明逐条清晰排版；已是最新版本时给出明确提示。",
+   "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+  }
+ ]
 }
