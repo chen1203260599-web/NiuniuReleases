@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.23",
+      "build": 151,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-22T14:21:18Z",
+      "releaseTag": "v1.0.23-build151",
+      "ipaName": "niuniu-v151.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v151.ipa",
+      "size": 2294713,
+      "sha256": "d8d3e35945cc89d139177b1d47ca5444ba5705e504f7b40849636a4e2c94d3b0",
+      "notes": "v151 试验：在 v150 熊猫式 HFP 守护基础上，检测到 Siri/HFP（或音频中断开始）时尝试通过私有 BluetoothManager 断开车机经典蓝牙，并强制 iPhone 扬声器输出，Siri 结束后尝试重连车机蓝牙。公开 API 无法断开经典蓝牙，本方案属实验性，失败会只写 [HFP守护] 日志并退回 v150 行为。仍只基于 v144 原包注入声音模块。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.22",
       "build": 150,
       "minimumOSVersion": "16.0",
