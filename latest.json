@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.21",
+      "build": 149,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-22T14:02:42Z",
+      "releaseTag": "v1.0.21-build149",
+      "ipaName": "niuniu-v149.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v149.ipa",
+      "size": 2297837,
+      "sha256": "7343df498a68e31ecf84f173380fe8185113e0e5d4f24b6ca9b1e29cf350a909",
+      "notes": "v149：尝试从源头拦截 HFP。车机蓝牙模式下所有音频会话选项强制移除 HFP、只保留 A2DP；新增 0.25 秒 HFP 轮询 + 路由变化/中断 20ms 级连续重试，发现 HFP 立即切回 iPhone 输出；去掉 v148 的静音保活播放器，避免与原生后台保持抢会话。仍严格基于 v144 原包，仅注入声音模块。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.20",
       "build": 148,
       "minimumOSVersion": "16.0",
