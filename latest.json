@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.17",
+      "build": 145,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-21T14:23:27Z",
+      "releaseTag": "v1.0.17-build145",
+      "ipaName": "niuniu-v145.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v145.ipa",
+      "size": 2296148,
+      "sha256": "abc15afa794ea98c961c6e771fdb0f119be4284a15374d35da8cb880ef87403e",
+      "notes": "v145：纯 v144 基线，仅加入 Siri 音频避让：喊 Siri 时临时切到 iPhone 输出，Siri 拉起后交回车机蓝牙 A2DP；不修改声音页与其它功能。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.16",
       "build": 144,
       "minimumOSVersion": "16.0",
