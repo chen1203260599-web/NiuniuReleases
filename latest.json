@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.22",
+      "build": 150,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-22T14:10:33Z",
+      "releaseTag": "v1.0.22-build150",
+      "ipaName": "niuniu-v150.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v150.ipa",
+      "size": 2291847,
+      "sha256": "7fab363a5917381c0b2b4a6c92122a212e36663fbfa9f83a10b097c76b39b94d",
+      "notes": "v150：按熊猫原版思路处理 Siri/HFP。去掉 v148 静音保活和 v149 强制切音频路由，不再主动改 AVAudioSession 类别；新增熊猫式 HFP 守护：检测到 BluetoothHFP 时只记录并保留当前 CarPlay 会话、跳过软重连，等车机回来，HFP 释放 1.5 秒后解除占用标记交由系统恢复 A2DP。仍严格基于 v144 原包，仅注入声音模块。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.21",
       "build": 149,
       "minimumOSVersion": "16.0",
