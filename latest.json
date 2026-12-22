@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.19",
+      "build": 147,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-22T00:32:33Z",
+      "releaseTag": "v1.0.19-build147",
+      "ipaName": "niuniu-v147.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v147.ipa",
+      "size": 2295894,
+      "sha256": "5a3b262fb5698649ef7c154c8587c39caa322825a1422d110b909542ec011f6e",
+      "notes": "v147：修复喊 Siri 后黑屏断开、回连无声的问题。Siri 期间保持 iPhone 输出，不再 0.95 秒强行交回；等 Siri 真正结束（中断结束/返回前台）后再恢复原音频类别并交回车机蓝牙 A2DP，HFP 残留则继续避让并重试；CarPlay 停止时清理避让状态。仍基于 v144 原包，仅含 Siri 音频避让。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.18",
       "build": 146,
       "minimumOSVersion": "16.0",
