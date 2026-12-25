@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.29",
+      "build": 163,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-25T03:03:32Z",
+      "releaseTag": "v1.0.29-build163",
+      "ipaName": "niuniu-v163.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v163.ipa",
+      "size": 3083423,
+      "sha256": "1feb03828e656862e54793b1a4149db04782ba9f01746b46fc1a755269d55521",
+      "notes": "v163：Siri 画面已进入车机视频，本次修复被 BluetoothHFP 触发的车机 0x10460 4112 切屏打断：Siri 期间将音频固定在 iPhone 内置麦克风+扬声器并拦截 HFP，保证 Siri 画面持续送到车机；Siri 结束后彻底释放录音会话并恢复 A2DP/playback，修复音乐 App 无法播放。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.28",
       "build": 162,
       "minimumOSVersion": "16.0",
