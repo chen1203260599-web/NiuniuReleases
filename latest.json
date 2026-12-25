@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.28",
+      "build": 162,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-25T02:53:54Z",
+      "releaseTag": "v1.0.28-build162",
+      "ipaName": "niuniu-v162.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v162.ipa",
+      "size": 3075495,
+      "sha256": "40cc7a3b7963de618a5871b30c0b8c897321f36c34c7a0a85f2e579f709e6671",
+      "notes": "v162：修复 Siri 不显示在车机屏幕。speechRecognition 麦克风上行掩码从 0x20000040（仅 24 kHz）改为 0x10000014（Opus 16 kHz mono + LPCM 8/16 kHz mono），使 iPhone 能协商 Siri 语音输入并把语音识别/画面投到车机；新增 /info 语音格式、音频流参数与 requestSiri 发送日志。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.27",
       "build": 161,
       "minimumOSVersion": "16.0",
