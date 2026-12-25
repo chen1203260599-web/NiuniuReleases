@@ -4,6 +4,19 @@
   "platform": "ios",
   "releases": [
     {
+      "version": "1.0.30",
+      "build": 164,
+      "minimumOSVersion": "16.0",
+      "publishedAt": "2026-12-25T13:36:47Z",
+      "releaseTag": "v1.0.30-build164",
+      "ipaName": "niuniu-v164.ipa",
+      "ipaURL": "https://gh-proxy.com/https://raw.githubusercontent.com/chen1203260599-web/NiuniuReleases/main/niuniu-v164.ipa",
+      "size": 3089117,
+      "sha256": "ad32f16fc46d472024e92fe86b7eed7692a0dfd5893c7c309c9615d2cea9efd6",
+      "notes": "v164：新增 Siri 信令保活（CarPlay 控制通道 OPTIONS 在 Siri 期间加速到 0.5 秒；车机 10922 每 0.6 秒 0x70000000、10921 每 1.2 秒媒体心跳）；Siri 期间忽略车机 4112 切走并取消 CarPlay 软重连预热，避免手机端 CarPlay 短暂黑屏和停帧。",
+      "pageURL": "https://github.com/chen1203260599-web/NiuniuReleases"
+    },
+    {
       "version": "1.0.29",
       "build": 163,
       "minimumOSVersion": "16.0",
